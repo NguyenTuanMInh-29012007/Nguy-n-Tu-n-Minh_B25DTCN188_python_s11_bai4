@@ -26,7 +26,7 @@ product_list = [
 while True:
     choice = input("""
     ===== HỆ THỐNG QUẢN LÝ SẢN PHẨM YODY =====
-    1. Hiển thị danh sách sản phẩm
+    1. Hiển thị danh sách sản phẩm và cảnh báo tồn kho
     2. Bán sản phẩm cho khách
     3. Nhập thêm hàng vào kho
     4. Xem báo cáo doanh thu
